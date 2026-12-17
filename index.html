@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Идеальные блины — рецепт тонких блинов на молоке</title>
+    <meta name="description" content="Точные пропорции, частые ошибки и понятный пошаговый рецепт тонких домашних блинов на молоке.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ШАПКА -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#top" class="logo">Идеальные блины</a>
+            <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+            <nav class="nav" id="nav" aria-label="Разделы рецепта">
+                <a href="#ingredients" class="nav__link">Ингредиенты</a>
+                <a href="#steps" class="nav__link">Приготовление</a>
+                <a href="#tips" class="nav__link">Советы</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="top">
+
+        <!-- ГЛАВНЫЙ ЭКРАН -->
+        <section class="hero">
+            <div class="container hero__inner">
+                <h1 class="hero__title">Идеальные блины</h1>
+                <p class="hero__text">Вкусное утро начинается здесь. Мы подобрали точные пропорции, разобрали частые ошибки и сделали понятный рецепт. С ним даже самый первый блин получится идеальным.</p>
+
+                <!-- ФОТО ГЛАВНОЕ: готовые блины (необязательно) -->
+                <figure class="photo photo--hero">
+                    <!-- <img src="img/hero.jpg" alt="Стопка тонких блинов"> -->
+                </figure>
+            </div>
+        </section>
+
+        <!-- ИНФОРМАЦИЯ О РЕЦЕПТЕ -->
+        <section class="facts container" aria-label="О рецепте">
+            <div class="facts__item">
+                <span class="facts__label">Время</span>
+                <span class="facts__value">около 40 минут</span>
+            </div>
+            <div class="facts__item">
+                <span class="facts__label">Сложность</span>
+                <span class="facts__value">легко</span>
+            </div>
+            <div class="facts__item">
+                <span class="facts__label">Выход</span>
+                <span class="facts__value">20-25 блинов</span>
+            </div>
+        </section>
+
+        <!-- ИНГРЕДИЕНТЫ -->
+        <section class="section container" id="ingredients">
+            <h2 class="section__title">Ингредиенты</h2>
+            <p class="section__lead">Отмечайте продукты, которые уже достали.</p>
+
+            <ul class="ingredients" id="ingredientList">
+                <li class="ingredient">
+                    <label>
+            <input type="checkbox">
+            <span class="ingredient__name">Молоко</span>
+            <span class="ingredient__amount">500 мл</span>
+          </label>
+                </li>
+                <li class="ingredient">
+                    <label>
+            <input type="checkbox">
+            <span class="ingredient__name">Мука</span>
+            <span class="ingredient__amount">150 г</span>
+          </label>
+                </li>
+                <li class="ingredient">
+                    <label>
+            <input type="checkbox">
+            <span class="ingredient__name">Яйца</span>
+            <span class="ingredient__amount">2 шт.</span>
+          </label>
+                </li>
+                <li class="ingredient">
+                    <label>
+            <input type="checkbox">
+            <span class="ingredient__name">Сахар</span>
+            <span class="ingredient__amount">2-4 столовые ложки</span>
+          </label>
+                </li>
+                <li class="ingredient">
+                    <label>
+            <input type="checkbox">
+            <span class="ingredient__name">Соль</span>
+            <span class="ingredient__amount">1.5 столовой ложки</span>
+          </label>
+                </li>
+                <li class="ingredient">
+                    <label>
+            <input type="checkbox">
+            <span class="ingredient__name">Сода</span>
+            <span class="ingredient__amount">1.5 столовой ложки</span> 
+          </label>
+                </li>
+                <li class="ingredient">
+                    <label>
+            <input type="checkbox">
+            <span class="ingredient__name">Растительное масло</span>
+            <span class="ingredient__amount">50 г</span>
+          </label>
+                </li>
+                <li class="ingredient">
+                    <label>
+            <input type="checkbox">
+            <span class="ingredient__name">Ванильный сахар</span>
+            <span class="ingredient__amount">1 пакетик</span>
+          </label>
+                </li>
+            </ul>
+
+            <!-- ФОТО ИНГРЕДИЕНТЫ: все продукты на столе (необязательно) -->
+            <figure class="photo">
+                <!-- <img src="img/ingredients.jpg" alt="Продукты для блинов"> -->
+            </figure>
+        </section>
+
+        <!-- ПРИГОТОВЛЕНИЕ -->
+        <section class="section container" id="steps">
+            <h2 class="section__title">Приготовление</h2>
+
+            <ol class="steps">
+
+                <li class="step">
+                    <div class="step__card">
+                        <!-- ФОТО 1: Подготовка ингредиентов -->
+                        <figure class="photo">
+                            <img src="img/step-1.jpg" alt="Подготовка ингредиентов">
+                        </figure>
+                        <div class="step__body">
+                            <h3 class="step__title">Подготовка ингредиентов</h3>
+                            <p>Подготавливаем все ингредиенты. Перед взвешиванием рекомендуется, чтобы продукты были комнатной температуры. Отдельно подогреваем молоко (примерно 30 секунд), чтобы ингредиенты лучше соединялись.</p>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="step">
+                    <div class="step__card">
+                        <!-- ФОТО 2: Смешиваем жидкие ингредиенты -->
+                        <figure class="photo">
+                            <img src="img/step-2.jpg" alt="Молоко, яйца и сахар в миске">
+                        </figure>
+                        <div class="step__body">
+                            <h3 class="step__title">Смешиваем жидкие ингредиенты</h3>
+                            <p>В отдельную миску вливаем 250 мл молока. Далее вбиваем два яйца и всыпаем сахар, соль, соду и ванильный сахар(пол пакетика).</p>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="step">
+                    <div class="step__card">
+                        <!-- ФОТО 3: Взбиваем и добавляем муку -->
+                        <figure class="photo">
+                            <img src="img/step-3.jpg" alt="Добавление муки в тесто">
+                        </figure>
+                        <div class="step__body">
+                            <h3 class="step__title">Взбиваем и добавляем муку</h3>
+                            <p>Взбиваем до однородности и небольшой пены венчиком или миксером. Далее просеиваем и всыпаем муку (150 г), тщательно перемешиваем.</p>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="step">
+                    <div class="step__card">
+
+                        <figure class="photo">
+                            <img src="img/step-4.jpg" alt="Растительное масло в тесте">
+                        </figure>
+                        <div class="step__body">
+                            <h3 class="step__title">Добавляем масло</h3>
+                            <p>Далее добавляем масло (50 г) и перемешиваем.</p>
+                            <p>Если вам кажется, что масла слишком много, не переживайте: это делается для того, чтобы в дальнейшем не смазывать сковородку при каждом переворачивании блинов.</p>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="step">
+                    <div class="step__card">
+
+                        <figure class="photo">
+                            <img src="img/step-5.jpg" alt="Тесто с мукой в миске">
+                        </figure>
+                        <div class="step__body">
+                            <h3 class="step__title">Добавляем оставшуюся муку</h3>
+                            <p>После добавляем оставшуюся муку и перемешиваем до однородной массы, следим, чтобы не было комочков.</p>
+                            <p>Сначала тесто будет как густая сметана — это хорошо, так легче разбить комочки.</p>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="step">
+                    <div class="step__card">
+
+                        <figure class="photo">
+                            <img src="img/step-6.jpg" alt="Вливаем молоко в тесто">
+                        </figure>
+                        <div class="step__body">
+                            <h3 class="step__title">Добавляем оставшееся молоко</h3>
+                            <p>Теперь добавляем оставшееся молоко и снова перемешиваем.</p>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="step">
+                    <div class="step__card">
+
+                        <figure class="photo">
+                            <img src="img/step-7.jpg" alt="Тесто на сковороде">
+                        </figure>
+                        <div class="step__body">
+                            <h3 class="step__title">Как определить нагреласть сковородка или нет?</h3>
+                            <p>Если масло стало скатываться по сковородке как вода, то можно начинать!</p>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="step">
+                    <div class="step__card">
+
+                        <figure class="photo">
+                            <img src="img/step-8.jpg" alt="Переворачиваем блин лопаткой">
+                        </figure>
+                        <div class="step__body">
+                            <h3 class="step__title">Переворачиваем блин</h3>
+                            <p>Когда края блинчика подрумянились, а сверху тесто стало чуть сухим, аккуратно поддеваем блин, начиная с края, просовывая лопатку до середины блина, и переворачиваем.</p>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="step">
+                    <div class="step__card">
+
+                        <figure class="photo">
+                            <img src="img/step-9.jpg" alt="Стопка готовых блинов">
+                        </figure>
+                        <div class="step__body">
+                            <h3 class="step__title">Складываем блины на тарелку</h3>
+                            <p>Кладём наши блины на тарелку (при желании — с полотенцем или сухой салфеткой).</p>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="step">
+                    <div class="step__card">
+
+                        <figure class="photo">
+                            <img src="img/step-10.jpg" alt="Блины с вареньем и сметаной к чаю">
+                        </figure>
+                        <div class="step__body">
+                            <h3 class="step__title">Подаём к столу</h3>
+                            <p>Подавайте блины с вареньем, сметаной, мёдом или другими любимыми добавками.</p>
+                            <p>Обязательно готовьте блины с позитивом и хорошим настроением!</p>
+                        </div>
+                    </div>
+                </li>
+
+            </ol>
+        </section>
+
+        <!-- СОВЕТЫ -->
+        <section class="section container" id="tips">
+            <h2 class="section__title">Полезные советы</h2>
+            <ul class="tips">
+                <li class="tip">Используйте ингредиенты комнатной температуры.</li>
+                <li class="tip">Просеивайте муку, чтобы тесто получилось более однородным.</li>
+                <li class="tip">Первый блин поможет определить, нужно ли немного изменить температуру сковороды или консистенцию теста.</li>
+                <li class="tip">Муку высыпаем постепенно, потому что могут появиться комочки, если засыпать всё сразу.</li>
+                <li class="tip">Если тесто получается слишком густое, то можно добавить до 50 грамм воды, вода делает тесто более нежным и лёгким.</li>
+                <li class="tip">Пока мы жарим блины переодически перемешиваем тесто чтобы оно не застаивалось.</li>
+            </ul>
+        </section>
+
+        <!-- ФИНАЛ -->
+        <section class="finale container">
+            <p class="finale__text">Готовьте блины с позитивом и хорошим настроением! Приятного аппетита!</p>
+            <!-- ФОТО ФИНАЛ: готовое блюдо на столе (необязательно) -->
+            <figure class="photo">
+                <!-- <img src="img/finale.jpg" alt="Накрытый стол с блинами"> -->
+            </figure>
+        </section>
+
+    </main>
+
+    <!-- ФУТЕР -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <span>Идеальные блины</span>
+            <span>Учебный проект</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
